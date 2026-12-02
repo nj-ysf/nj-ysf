@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:161b22,100:1f6feb&amp;height=220&amp;section=header&amp;text=Naji%20Youssef&amp;fontSize=50&amp;fontColor=58a6ff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Big%20Data%20%26%20Cloud%20Engineering%20%7C%20AI%20%7C%20Web%20Development&amp;descSize=17&amp;descColor=8b949e&amp;descAlignY=55" width="100%" alt="Naji Youssef" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Naji%20Youssef&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=35&desc=Big%20Data%20%26%20Cloud%20Engineering%20%7C%20AI%20%7C%20Web%20Development&descSize=17&descColor=8b949e&descAlignY=55" width="100%" alt="Naji Youssef" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=800&amp;height=55&amp;lines=Second-year+engineering+student+at+ENSET+Mohammedia;AI+%26+Backend+Engineer+%7C+Freelance+Web+Developer;Building+useful+systems+with+data+and+AI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=800&height=55&lines=Second-year+engineering+student+at+ENSET+Mohammedia;AI+%26+Backend+Engineer+%7C+Freelance+Web+Developer;Building+useful+systems+with+data+and+AI)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nj--ysf.github.io-58a6ff?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white&amp;labelColor=0d1117)](https://nj-ysf.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Youssef_Naji-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white)](https://www.linkedin.com/in/youssef-naji-5b32b4352/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white)](mailto:najiy514@gmail.com)
-![Profile views](https://komarev.com/ghpvc/?username=nj-ysf&amp;color=1f6feb&amp;style=for-the-badge&amp;label=Profile+Views)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nj--ysf.github.io-58a6ff?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117)](https://nj-ysf.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Youssef_Naji-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-naji-5b32b4352/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:najiy514@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=nj-ysf&color=1f6feb&style=for-the-badge&label=Profile+Views)
 
 </div>
 
 ## About me
 
-I'm **Naji Youssef**, a second-year Big Data &amp; Cloud Computing engineering student at **ENSET Mohammedia** and a freelance web developer based in El Jadida, Morocco.
+I'm **Naji Youssef**, a second-year Big Data & Cloud Computing engineering student at **ENSET Mohammedia** and a freelance web developer based in El Jadida, Morocco.
 
 I hold a Bachelor's degree in Database and Software Development. I enjoy building modern web applications and applied AI systems, with a focus on machine learning, backend engineering, data, and emerging technologies. I am open to internships, collaborations, and challenging projects.
 
@@ -26,9 +26,9 @@ I hold a Bachelor's degree in Database and Software Development. I enjoy buildin
 
 ## Education
 
-- **Engineering Degree — Big Data &amp; Cloud Computing** · ENSET Mohammedia · Second year, in progress
-- **Bachelor's Degree — Database &amp; Software Development** · Chouaib Doukkali University · 2024
-- **DEUG — Mathematics &amp; Computer Science** · Chouaib Doukkali University · 2022
+- **Engineering Degree — Big Data & Cloud Computing** · ENSET Mohammedia · Second year, in progress
+- **Bachelor's Degree — Database & Software Development** · Chouaib Doukkali University · 2024
+- **DEUG — Mathematics & Computer Science** · Chouaib Doukkali University · 2022
 
 ## Featured projects
 
@@ -83,33 +83,33 @@ I hold a Bachelor's degree in Database and Software Development. I enjoy buildin
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&amp;logo=openjdk&amp;logoColor=ED8B00)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-0d1117?style=for-the-badge&amp;logo=php&amp;logoColor=777BB4)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&amp;logo=c&amp;logoColor=A8B9CC)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-0d1117?style=for-the-badge&logo=php&logoColor=777BB4)
+![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
 
-**AI &amp; Data**
+**AI & Data**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&amp;logo=pytorch&amp;logoColor=EE4C2C)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&amp;logo=opencv&amp;logoColor=5C3EE8)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&amp;logo=pandas&amp;logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&amp;logo=numpy&amp;logoColor=4DABCF)
-![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&amp;logo=langchain&amp;logoColor=1C3C3C)
-![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&amp;logo=graphql&amp;logoColor=E10098)
+![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458)
+![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=graphql&logoColor=E10098)
 
-**Backend, Databases &amp; Tools**
+**Backend, Databases & Tools**
 
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&amp;logo=django&amp;logoColor=44B78B)
-![REST API](https://img.shields.io/badge/REST_API-0d1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=009688)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&amp;logo=mysql&amp;logoColor=4479A1)
-![Oracle](https://img.shields.io/badge/Oracle-0d1117?style=for-the-badge&amp;logo=oracle&amp;logoColor=F80000)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&amp;logo=git&amp;logoColor=F05032)
+![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=44B78B)
+![REST API](https://img.shields.io/badge/REST_API-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
+![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Oracle](https://img.shields.io/badge/Oracle-0d1117?style=for-the-badge&logo=oracle&logoColor=F80000)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
 
 </div>
 
-## Leadership &amp; languages
+## Leadership & languages
 
 - **Leader, Organization Cell — LDX Club:** coordinated activities, events, and team members at ENSET Mohammedia.
 - **Development Lead — University Sports Club:** built internal applications and supported club communications.
@@ -119,10 +119,10 @@ I hold a Bachelor's degree in Database and Software Development. I enjoy buildin
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nj-ysf&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;icon_color=1f6feb&amp;text_color=8b949e" height="165" alt="Naji's GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nj-ysf&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=8b949e" height="165" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=nj-ysf&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" height="165" alt="Naji's GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nj-ysf&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" height="165" alt="Most used languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=nj-ysf&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;stroke=1f6feb&amp;ring=58a6ff&amp;fire=58a6ff&amp;currStreakLabel=58a6ff" width="700" alt="GitHub contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=nj-ysf&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1f6feb&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="700" alt="GitHub contribution streak" />
 
 </div>
 
@@ -138,4 +138,4 @@ I hold a Bachelor's degree in Database and Software Development. I enjoy buildin
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:161b22,100:1f6feb&amp;height=120&amp;section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer" width="100%" alt="" />
