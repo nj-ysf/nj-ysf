@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Naji%20Youssef&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=35&desc=Big%20Data%20%26%20Cloud%20Engineering%20%7C%20AI%20%7C%20Web%20Development&descSize=17&descColor=8b949e&descAlignY=55" width="100%" alt="Naji Youssef" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=800&height=55&lines=Second-year+engineering+student+at+ENSET+Mohammedia;AI+%26+Backend+Engineer+%7C+Freelance+Web+Developer;Building+useful+systems+with+data+and+AI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=800&height=55&lines=Second-year+engineering+student+at+ENSET+Mohammedia;AI+%26+Backend+Engineer+%7C+Freelance+Web+Developer;Building+useful+systems+with+data+and+AI)](https://github.com/DenverCoder1/readme-typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nj--ysf.github.io-58a6ff?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117)](https://nj-ysf.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Youssef_Naji-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-naji-5b32b4352/)
@@ -36,7 +36,7 @@ I hold a Bachelor's degree in Database and Software Development. I enjoy buildin
 <tr>
 <td width="50%" valign="top">
 <a href="https://nj-ysf.github.io/#projects"><img src="https://raw.githubusercontent.com/nj-ysf/nj-ysf/main/assets/projects/mantouji.svg" width="100%" alt="MANTOUJI project cover"></a>
-<h3>MANTOUJI</h3>
+<h3><a href="https://nj-ysf.github.io/#projects">MANTOUJI</a></h3>
 <p>Platform for Moroccan local products, connecting cooperatives and consumers while improving traceability and digital presence.</p>
 <p><code>Next.js</code> <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
 </td>
@@ -93,15 +93,15 @@ I hold a Bachelor's degree in Database and Software Development. I enjoy buildin
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458)
+![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=E70488)
 ![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=4DABCF)
-![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
-![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=graphql&logoColor=E10098)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=white)
 
 **Backend, Databases & Tools**
 
 ![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=44B78B)
-![REST API](https://img.shields.io/badge/REST_API-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
+![REST API](https://img.shields.io/badge/REST_API-0d1117?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539)
 ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![Oracle](https://img.shields.io/badge/Oracle-0d1117?style=for-the-badge&logo=oracle&logoColor=F80000)
 ![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
@@ -119,10 +119,10 @@ I hold a Bachelor's degree in Database and Software Development. I enjoy buildin
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nj-ysf&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" height="165" alt="Naji's GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nj-ysf&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" height="165" alt="Most used languages" />
+<img src="https://raw.githubusercontent.com/nj-ysf/nj-ysf/output/github-stats.svg" height="165" alt="Naji's GitHub statistics" />
+<img src="https://raw.githubusercontent.com/nj-ysf/nj-ysf/output/github-top-langs.svg" height="165" alt="Most used languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=nj-ysf&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1f6feb&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="700" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=nj-ysf&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=1f6feb&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="700" alt="GitHub contribution streak" />
 
 </div>
 
